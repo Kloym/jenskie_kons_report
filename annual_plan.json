@@ -1,33 +1,33 @@
 {
   "version": 1,
-  "asOf": "2026-11-01",
+  "asOf": "2026-12-01",
   "monthPlanTotal": 12085,
   "departments": [
     {
       "name": "ЦЖЗ на Лобненской",
       "yearPlan": 33992,
-      "previousActual": 22821,
+      "previousActual": 24730,
       "monthPlan": 4397,
       "monthActual": 0
     },
     {
       "name": "ЦЖЗ на Петрозаводской",
       "yearPlan": 23868,
-      "previousActual": 14561,
+      "previousActual": 15647,
       "monthPlan": 3254,
       "monthActual": 0
     },
     {
       "name": "ЖК №10",
       "yearPlan": 2944,
-      "previousActual": 1744,
+      "previousActual": 2007,
       "monthPlan": 514,
       "monthActual": 0
     },
     {
       "name": "ЦЖЗ на Планетной",
       "yearPlan": 27313,
-      "previousActual": 15890,
+      "previousActual": 17274,
       "monthPlan": 3921,
       "monthActual": 0
     }
